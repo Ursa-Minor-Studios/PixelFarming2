@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://caqqxwebehuyk"]
+
+[ext_resource type="Texture2D" uid="uid://bskxall4od7gr" path="res://Assets/Icons/CropsIcon.png" id="1_nyy37"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_68gg3"]
+size = Vector2(119, 132)
+
+[node name="Turnip" type="Area2D" unique_id=1597694283]
+
+[node name="Turnip" type="Sprite2D" parent="." unique_id=1006675421]
+scale = Vector2(0.396, 0.396)
+texture = ExtResource("1_nyy37")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1820933135]
+position = Vector2(-2.5, -9)
+shape = SubResource("RectangleShape2D_68gg3")
+
+[node name="TurnipTimer" type="Timer" parent="." unique_id=89284797]
+unique_name_in_owner = true
+wait_time = 40.0
+autostart = true
+ignore_time_scale = true

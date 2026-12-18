@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bjphq8kfr4kop"]
+
+[ext_resource type="Texture2D" uid="uid://bskxall4od7gr" path="res://Assets/Icons/CropsIcon.png" id="1_w42hq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5e65t"]
+size = Vector2(119, 123)
+
+[node name="Watermelon" type="Area2D" unique_id=283021889]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1735626137]
+position = Vector2(-0.396, 0.396)
+scale = Vector2(0.396, 0.396)
+texture = ExtResource("1_w42hq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1779180638]
+position = Vector2(-3.5, -6.5)
+shape = SubResource("RectangleShape2D_5e65t")
+
+[node name="WatermelonTimer" type="Timer" parent="." unique_id=1919063950]
+unique_name_in_owner = true
+wait_time = 70.0
+autostart = true
+ignore_time_scale = true

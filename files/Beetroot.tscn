@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dh7xw1a7u7mbp"]
+
+[ext_resource type="Script" uid="uid://citkv7npdmqba" path="res://Assets/Scripts/beetroot.gd" id="1_adkiu"]
+[ext_resource type="Texture2D" uid="uid://bskxall4od7gr" path="res://Assets/Icons/CropsIcon.png" id="1_pomr1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_adkiu"]
+size = Vector2(117, 127)
+
+[node name="Beetroot" type="Area2D" unique_id=1682586259]
+script = ExtResource("1_adkiu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780148725]
+scale = Vector2(0.396, 0.396)
+texture = ExtResource("1_pomr1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1413036911]
+position = Vector2(-2.5, -7.5)
+shape = SubResource("RectangleShape2D_adkiu")
+
+[node name="BeetrootTimer" type="Timer" parent="." unique_id=105920563]
+unique_name_in_owner = true
+wait_time = 50.0
+autostart = true
+ignore_time_scale = true
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="timeout" from="BeetrootTimer" to="." method="_on_beetroot_timer_timeout"]

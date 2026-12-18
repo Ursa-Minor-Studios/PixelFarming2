@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://1ukea7u5awc0"]
+
+[ext_resource type="Texture2D" uid="uid://bskxall4od7gr" path="res://Assets/Icons/CropsIcon.png" id="1_na7ci"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_na7ci"]
+size = Vector2(119, 125)
+
+[node name="SweetPotato" type="Area2D" unique_id=1844616848]
+
+[node name="SweetPotato" type="Sprite2D" parent="." unique_id=1264524849]
+scale = Vector2(0.396, 0.396)
+texture = ExtResource("1_na7ci")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=130291946]
+position = Vector2(-2.5, -6.5)
+shape = SubResource("RectangleShape2D_na7ci")
+
+[node name="SweetPotatoTimer" type="Timer" parent="." unique_id=853242732]
+unique_name_in_owner = true
+wait_time = 85.0
+autostart = true
+ignore_time_scale = true
