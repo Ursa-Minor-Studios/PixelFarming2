@@ -1,9 +1,6 @@
 extends Node2D
 class_name UserPlacement
-###########################################################
-###  SCRIPT SECTION #1: USER PLACEMENT
-###  DESCRIPTION: Contains the user placement system
-###########################################################
+
 
 var Crops = {
 	beetroot = preload("res://Assets/Crops/Beetroot.tscn"),
