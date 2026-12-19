@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cdr4o2serkmw1"]
+
+[ext_resource type="Script" uid="uid://b3k7ht1egxwys" path="res://Assets/Scripts/radish.gd" id="1_3gx1j"]
+[ext_resource type="Texture2D" uid="uid://bskxall4od7gr" path="res://Assets/Icons/CropsIcon.png" id="1_hngtq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3gx1j"]
+size = Vector2(118, 125)
+
+[node name="Radish" type="Area2D" unique_id=1597445086]
+script = ExtResource("1_3gx1j")
+
+[node name="Radish" type="Sprite2D" parent="." unique_id=941790055]
+scale = Vector2(-0.396, 0.396)
+texture = ExtResource("1_hngtq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1454676097]
+position = Vector2(2.0000005, -7.5)
+shape = SubResource("RectangleShape2D_3gx1j")
+
+[node name="RadishTimer" type="Timer" parent="." unique_id=1533544202]
+unique_name_in_owner = true
+wait_time = 35.0
+autostart = true
+ignore_time_scale = true
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="timeout" from="RadishTimer" to="." method="_on_radish_timer_timeout"]
