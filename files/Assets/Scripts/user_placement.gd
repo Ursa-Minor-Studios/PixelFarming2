@@ -72,7 +72,6 @@ func _input(event):
 
 func _on_area_entered(viewport, event, shape_idx):
 	queue_free()
-
 # Runs when someone presses the delete button. Deletes the crop once someone clicks on it.
 func _on_crop_clicked(viewport, event, shape_idx, unwanted_crop):
 	if event is InputEventMouseButton and event.is_pressed() and currentBuildMode == buildingModes[2]:
